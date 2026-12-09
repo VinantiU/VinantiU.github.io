@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinanti Ummarji | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #171717;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 9%;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    background: white;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #7136a8;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #7136a8;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.hero {
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: #7136a8;
+}
+
+.hero p {
+    color: #666;
+    max-width: 600px;
+}
+
+.tag {
+    color: #7136a8;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 11px 23px;
+    background: #7136a8;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about {
+    background: #f8f7fa;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    border: 1px solid #e8e4ed;
+    padding: 24px;
+    border-radius: 9px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    border-color: #7136a8;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+}
+
+.project-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #7136a8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.skills {
+    background: #f8f7fa;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    padding: 9px 18px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.contact a {
+    color: #7136a8;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #171717;
+    color: white;
+    font-size: 13px;
+}
+
+@media(max-width: 650px) {
+    nav {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 8px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Vinanti.</div>
+    <div>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="tag">HELLO, WELCOME TO MY PORTFOLIO</div>
+    <h1>Hi, I'm <span>Vinanti Ummarji</span></h1>
+    <h3>Engineering Student | Aspiring Developer</h3>
+    <p>
+        I'm a 3rd Semester B.Tech Computer Science
+        Engineering student interested in programming,
+        problem-solving and learning new technologies.
+        I enjoy building projects and improving my skills
+        through practical experience.
+    </p>
+    <div>
+        <a href="#projects" class="btn">Explore My Projects</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I'm currently pursuing B.Tech in Computer Science
+        and Engineering. As a student, I'm building my
+        foundation in programming, data structures,
+        database management and software development.
+        <br><br>
+        I believe in learning by doing, exploring new ideas
+        and continuously improving through practice
+        and collaboration.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Hello World</h3>
+            <p>
+                My introductory GitHub repository for
+                learning the basics of repositories,
+                commits and version control.
+            </p>
+            <a href="https://github.com/VinantiU/hello-world"
+               target="_blank">View Project →</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Pair Programming Collaboration Log</h3>
+            <p>
+                A collaboration log documenting
+                pair-programming practice and teamwork
+                during development.
+            </p>
+            <a href="https://github.com/VinantiU?tab=repositories"
+               target="_blank">View on GitHub →</a>
+        </div>
+
+        <div class="project-card">
+            <h3>LeetCode Solutions</h3>
+            <p>
+                A collection of coding practice and
+                problem-solving solutions to strengthen
+                programming and algorithmic thinking.
+            </p>
+            <a href="https://github.com/VinantiU/leetcode-solutions"
+               target="_blank">View Project →</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>
+                An academic project focused on managing
+                student information and understanding
+                programming concepts.
+            </p>
+            <a href="https://github.com/VinantiU?tab=repositories"
+               target="_blank">View on GitHub →</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="skills" id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill-list">
+        <div class="skill">C Programming</div>
+        <div class="skill">Data Structures</div>
+        <div class="skill">Java</div>
+        <div class="skill">SQL</div>
+        <div class="skill">DBMS</div>
+        <div class="skill">Git & GitHub</div>
+        <div class="skill">VS Code</div>
+        <div class="skill">Problem Solving</div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Get In Touch</h2>
+    <p>
+        I'm always interested in learning, collaborating
+        and connecting with fellow developers.
+    </p>
+    <p style="margin-top:15px">
+        GitHub:
+        <a href="https://github.com/VinantiU" target="_blank">
+            github.com/VinantiU
+        </a>
+    </p>
+</section>
+
+<footer>
+    © 2026 Vinanti Ummarji | Built with HTML & CSS
+</footer>
+
+</body>
+</html>
